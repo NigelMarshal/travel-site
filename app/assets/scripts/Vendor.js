@@ -1,3 +1,3 @@
-import "../../temp/scripts/modernizr";
+import "./modernizr";
 import 'picturefill';
 import 'lazysizes'; 
