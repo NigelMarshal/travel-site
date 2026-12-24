@@ -56,6 +56,10 @@
 		z-index:10;
 		top: 10px;
 		right: 10px;
+		padding: 0;
+		border: 0;
+		background: none;
+		cursor: pointer;
 
 		&::before {
 			content:"";
@@ -112,6 +116,7 @@
 
 	&__menu-content{
 		opacity:0;
+		visibility: hidden;
 		transform: scale(1.2);
 		transition: all .3s ease-out;
 		z-index: -10;
@@ -121,6 +126,7 @@
 
 		@mixin atMedium{
 			opacity: 1;
+			visibility: visible;
 			z-index: 1;
 			padding-top: 0;
 			transform: scale(1);
@@ -128,6 +134,7 @@
 
 		&--is-visible{
 			opacity: 1;
+			visibility: visible;
 			z-index: 1;
 			transform: scale(1);
 		}

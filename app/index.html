@@ -20,15 +20,13 @@
         <div class="site-header__logo__graphic icon icon--clear-view-escapes">Clear View Escapes</div>
       </div>
       
-      <div class="site-header__menu-icon">
- 
-        <div class="site-header__menu-icon__middle"></div>
-     
-      </div>
+      <button type="button" class="site-header__menu-icon" aria-label="Menu" aria-expanded="false">
+        <span class="site-header__menu-icon__middle"></span>
+      </button>
 
       <div class="site-header__menu-content">
         <div class="site-header__btn-container">
-          <a href="#" class="btn open-modal">Get in Touch</a>
+          <button type="button" class="btn open-modal">Get in Touch</button>
         </div>
         <nav class="primary-nav primary-nav--pull-right">
           <ul>
@@ -55,7 +53,7 @@
         <h1 class="large-hero__title">Your clarity.</h1>
         <h2 class="large-hero__subtitle">One trip away.</h2>
         <p class="large-hero__description">We create soul restoring journeys that inspire you to be you.</p>
-        <p><a href="#" class="btn btn--orange btn--large open-modal">Get Started Today</a></p>
+        <p><button type="button" class="btn btn--orange btn--large open-modal">Get Started Today</button></p>
       </div>
     </div>
   </div>
@@ -171,13 +169,13 @@
 
  <footer class="site-footer">
     <div class="wrapper">
-      <p><span class="site-footer__text">Copyright &copy; 2016 Clear View Escapes. All rights reserved.</span> <a href="#" class="btn btn--orange open-modal">Get in Touch</a></p>
+      <p><span class="site-footer__text">Copyright &copy; 2016 Clear View Escapes. All rights reserved.</span> <button type="button" class="btn btn--orange open-modal">Get in Touch</button></p>
     </div>
   </footer>
 
-  <div class="modal">
+  <dialog class="modal" aria-labelledby="modal-title">
     <div class="modal__inner">
-      <h2 class="section-title section-title--blue section-title--less-margin"><span class="icon icon--mail section-title__icon"></span> Get in <strong>Touch</strong></h2>
+      <h2 id="modal-title" class="section-title section-title--blue section-title--less-margin"><span class="icon icon--mail section-title__icon"></span> Get in <strong>Touch</strong></h2>
     <div class="wrapper wrapper--narrow">
       <p class="modal__description">We will have an online order system in place soon. Until then, connect with us on any of the platforms below!</p>
     </div>
@@ -189,8 +187,8 @@
       <a href="#" class="social-icons__icon"><span class="icon icon--youtube"></span></a>
     </div>
     </div>
-    <div class="modal__close">X</div>
-  </div>
+    <button type="button" class="modal__close" aria-label="Close">X</button>
+  </dialog>
 
   <script type="module" src="assets/scripts/app.js"></script>
 </body>

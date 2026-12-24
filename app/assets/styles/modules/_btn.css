@@ -1,7 +1,9 @@
 .btn {
   background-color: $mainBlue;
   color: #FFF;
-  text-decoration: none;
+  font: inherit;
+  border: 0;
+  cursor: pointer;
   padding: .75rem 1.2rem;
   display: inline-block;
 

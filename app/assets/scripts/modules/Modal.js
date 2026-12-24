@@ -15,24 +15,15 @@ class Modal {
 
 		//Clicking the x close modal button
 		this.closeModalButton.click(this.closeModal.bind(this));
-
-		//User pushes any key
-		$(document).keyup(this.keyPressHandler.bind(this));
-	}
-
-	keyPressHandler(e){
-		if(e.keyCode == 27){
-			this.closeModal();
-		}
 	}
 
 	openModal(){
-		this.modal.addClass("modal--is-visible");
-		return false; //to prevent scroll to top
+		//The browser keeps focus inside a modal <dialog>, closes it on Esc and puts focus back
+		this.modal[0].showModal();
 	}
 
 	closeModal(){
-		this.modal.removeClass("modal--is-visible");
+		this.modal[0].close();
 	}
 }
 

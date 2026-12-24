@@ -12,4 +12,5 @@ export default defineConfig({
   build: { outDir: '../docs', emptyOutDir: true },
   // Vite inlines the @import lines itself, before these plugins run.
   css: { postcss: { plugins: [mixins, simpleVars, nested, hexrgba] } },
+  test: { environment: 'happy-dom' },
 });
