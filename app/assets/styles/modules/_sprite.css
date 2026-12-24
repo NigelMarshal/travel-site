@@ -4,10 +4,6 @@
       background-image: url('/assets/images/sprites/sprite-cbdfe7ac.svg');
     }
 
-    .no-svg .icon{
-      background-image: url('/assets/images/sprites/sprite-cbdfe7ac.png');
-    }
-
   .icon--clear-view-escapes {
     width: 144.4px;
     height: 61.53px;

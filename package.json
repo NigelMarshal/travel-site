@@ -6,21 +6,23 @@
     "jquery-smooth-scroll": "^2.2.0",
     "lazysizes": "^5.3.2",
     "normalize.css": "^8.0.1",
-    "picturefill": "^3.0.2",
     "waypoints": "^4.0.1"
   },
   "devDependencies": {
+    "happy-dom": "^21.0.4",
     "postcss-hexrgba": "^2.1.0",
     "postcss-mixins": "^12.1.2",
     "postcss-nested": "^9.0.1",
     "postcss-simple-vars": "^7.0.1",
-    "vite": "^8.4.5"
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
   },
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "vitest run"
   }
 }

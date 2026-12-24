@@ -1,21 +1,27 @@
 .modal {
 	position: fixed;
-	z-index: 5;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	max-width: none;
+	max-height: none;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	color: inherit;
 	background-color: rgba(255, 255, 255, .94);
-	top: 0;
-	bottom: 0;
-	left: 0;
-	right: 0;
 	opacity:0;
-	visibility: hidden;
 	transform: scale(1.2);
-	transition: all .3s ease-out;
+	/* allow-discrete keeps the closed dialog on the page until it has faded out */
+	transition: all .3s ease-out allow-discrete;
 
-	&--is-visible{
+	&[open]{
 		opacity: 1;
-		visibility: visible;
 		transform: scale(1);
+	}
 
+	&::backdrop{
+		background: none;
 	}
 
 	&__inner{
@@ -36,6 +42,10 @@
 		position:absolute;
 		top:15px;
 		right:15px;
+		padding: 0;
+		border: 0;
+		background: none;
+		font: inherit;
 		font-size:2rem;
 		transform:scaleX(1.2);
 		transform-origin: 100% 0;
@@ -45,5 +55,13 @@
 			color: $mainOrange;
 			cursor: pointer;
 		}
+	}
+}
+
+/* Where the opening fade starts */
+@starting-style {
+	.modal[open]{
+		opacity: 0;
+		transform: scale(1.2);
 	}
 }
