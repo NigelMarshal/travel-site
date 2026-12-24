@@ -1,17 +1,17 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="en">
 <head>
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <link href='https://fonts.googleapis.com/css?family=Roboto:400,100,300,500,700' rel='stylesheet' type='text/css'>
   <title>Clear View Escapes</title>
   <meta name="keywords" content="Travel planning, travel bundles, travel escapes, affordable travel">
-  <meta name="description" content="Your clarify. One trip away. We create soul restoring journeys that inspire you to be you.">
+  <meta name="description" content="Your clarity. One trip away. We create soul restoring journeys that inspire you to be you.">
 
 
 
-  <script type="module" crossorigin src="./assets/index-oybBMWp6.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-B-xMojvn.css">
+  <script type="module" crossorigin src="./assets/index-DVv9Rnsx.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B2BqaYIR.css">
 </head>
 <body>
   <header class="site-header">
@@ -20,15 +20,13 @@
         <div class="site-header__logo__graphic icon icon--clear-view-escapes">Clear View Escapes</div>
       </div>
       
-      <div class="site-header__menu-icon">
- 
-        <div class="site-header__menu-icon__middle"></div>
-     
-      </div>
+      <button type="button" class="site-header__menu-icon" aria-label="Menu" aria-expanded="false">
+        <span class="site-header__menu-icon__middle"></span>
+      </button>
 
       <div class="site-header__menu-content">
         <div class="site-header__btn-container">
-          <a href="#" class="btn open-modal">Get in Touch</a>
+          <button type="button" class="btn open-modal">Get in Touch</button>
         </div>
         <nav class="primary-nav primary-nav--pull-right">
           <ul>
@@ -41,6 +39,7 @@
     </div>
   </header>
 
+  <main>
   <div class="large-hero">
     
     <picture>
@@ -55,7 +54,7 @@
         <h1 class="large-hero__title">Your clarity.</h1>
         <h2 class="large-hero__subtitle">One trip away.</h2>
         <p class="large-hero__description">We create soul restoring journeys that inspire you to be you.</p>
-        <p><a href="#" class="btn btn--orange btn--large open-modal">Get Started Today</a></p>
+        <p><button type="button" class="btn btn--orange btn--large open-modal">Get Started Today</button></p>
       </div>
     </div>
   </div>
@@ -80,7 +79,7 @@
         <div class="row__medium-8 row__medium-8--smaller">
           <div class="generic-content-container">
             <h2 class="headline headline--no-t-margin">Here&rsquo;s how we got started&hellip;</h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, <a href="#">quis nostrud exercitation</a> ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, <strong>quis nostrud exercitation</strong> ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
             <p>Duis aute irure dolor in <strong>reprehenderit in</strong> voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
             <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum velit esse cillum <strong>dolore eu fugiat.</strong></p>
           </div>
@@ -169,28 +168,30 @@
     </div>
   </div>
 
+  </main>
+
  <footer class="site-footer">
     <div class="wrapper">
-      <p><span class="site-footer__text">Copyright &copy; 2016 Clear View Escapes. All rights reserved.</span> <a href="#" class="btn btn--orange open-modal">Get in Touch</a></p>
+      <p><span class="site-footer__text">Copyright &copy; Clear View Escapes. All rights reserved.</span> <button type="button" class="btn btn--orange open-modal">Get in Touch</button></p>
     </div>
   </footer>
 
-  <div class="modal">
+  <dialog class="modal" aria-labelledby="modal-title">
     <div class="modal__inner">
-      <h2 class="section-title section-title--blue section-title--less-margin"><span class="icon icon--mail section-title__icon"></span> Get in <strong>Touch</strong></h2>
+      <h2 id="modal-title" class="section-title section-title--blue section-title--less-margin"><span class="icon icon--mail section-title__icon"></span> Get in <strong>Touch</strong></h2>
     <div class="wrapper wrapper--narrow">
-      <p class="modal__description">We will have an online order system in place soon. Until then, connect with us on any of the platforms below!</p>
+      <p class="modal__description">This is a demo: Clear View Escapes is not a real company. There is nothing to book, and the icons are only examples.</p>
     </div>
 
     <div class="social-icons">
-      <a href="#" class="social-icons__icon"><span class="icon icon--facebook"></span></a>
-      <a href="#" class="social-icons__icon"><span class="icon icon--twitter"></span></a>
-      <a href="#" class="social-icons__icon"><span class="icon icon--instagram"></span></a>
-      <a href="#" class="social-icons__icon"><span class="icon icon--youtube"></span></a>
+      <span class="social-icons__icon" role="img" aria-label="Facebook"><span class="icon icon--facebook"></span></span>
+      <span class="social-icons__icon" role="img" aria-label="Twitter"><span class="icon icon--twitter"></span></span>
+      <span class="social-icons__icon" role="img" aria-label="Instagram"><span class="icon icon--instagram"></span></span>
+      <span class="social-icons__icon" role="img" aria-label="YouTube"><span class="icon icon--youtube"></span></span>
     </div>
     </div>
-    <div class="modal__close">X</div>
-  </div>
+    <button type="button" class="modal__close" aria-label="Close">X</button>
+  </dialog>
 
 </body>
 </html>
