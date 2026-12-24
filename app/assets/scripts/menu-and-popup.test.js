@@ -47,3 +47,9 @@ test('each "Get in Touch" or "Get Started" button opens the popup, its X closes 
     expect(popup.open).toBe(false);
   }
 });
+
+test('no link on the page leads nowhere', () => {
+  const targets = [...document.querySelectorAll('a')].map(link => link.getAttribute('href'));
+  expect(targets).toHaveLength(3);
+  for (const target of targets) expect(find(target)).not.toBeNull();
+});
