@@ -53,3 +53,10 @@ test('no link on the page leads nowhere', () => {
   expect(targets).toHaveLength(3);
   for (const target of targets) expect(find(target)).not.toBeNull();
 });
+
+test('the phone menu closes after a choice of section', () => {
+  const button = find('button.site-header__menu-icon');
+  button.click();
+  find('#features-link').click();
+  expect(button.getAttribute('aria-expanded')).toBe('false');
+});

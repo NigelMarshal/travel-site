@@ -5,11 +5,13 @@ class MobileMenu {
     this.siteHeader = $(".site-header")
     this.menuIcon = $(".site-header__menu-icon");
     this.menuContent = $(".site-header__menu-content");
+    this.menuLinks = $(".primary-nav a");
     this.events();
   }
 
   events() {
     this.menuIcon.click(this.toggleTheMenu.bind(this));
+    this.menuLinks.click(() => this.showTheMenu(false));
     this.siteHeader.on("keydown", this.keyPressHandler.bind(this));
   }
 
