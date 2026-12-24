@@ -6,7 +6,6 @@
     "jquery-smooth-scroll": "^2.2.0",
     "lazysizes": "^5.3.2",
     "normalize.css": "^8.0.1",
-    "picturefill": "^3.0.2",
     "waypoints": "^4.0.1"
   },
   "devDependencies": {
