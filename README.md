@@ -3,7 +3,7 @@ Improving on project structure template, functionality and code readability
 
 This demo site was my code playground to improve on my knowledge of Node.js, NPM, Object-oriented JavaScript, ES6, webpack, Gulp & BEM
 
-The site is now built with Vite 8 instead of webpack and Gulp. It is live at https://www.nigelmarshal.com/travel-site/
+The site is now built with Vite 8 instead of webpack and Gulp. It is live at https://nm-travel-site.netlify.app
 
 ## How to run it
 
@@ -15,4 +15,4 @@ run `npm install` for the dependencies
 
 and then `npm run dev` to boot up a local server at http://localhost:5173
 
-`npm run build` builds the site into `docs/`, the folder GitHub Pages serves
+`npm run build` builds the site into `docs/`, the folder that goes online

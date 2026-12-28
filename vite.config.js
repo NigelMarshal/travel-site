@@ -6,9 +6,9 @@ import hexrgba from 'postcss-hexrgba';
 
 export default defineConfig({
   root: 'app',
-  // Relative paths: the site is served from the sub folder /travel-site/.
+  // Relative paths: the build works at any address, also in a sub folder.
   base: './',
-  // GitHub Pages serves docs/ on master.
+  // docs/ is the folder that goes online (Netlify).
   build: { outDir: '../docs', emptyOutDir: true },
   // Vite inlines the @import lines itself, before these plugins run.
   css: { postcss: { plugins: [mixins, simpleVars, nested, hexrgba] } },
